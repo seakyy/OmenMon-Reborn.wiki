@@ -1,6 +1,6 @@
 # Wiki source files
 
-This folder contains the Markdown source for the [OmenMon-Reborn GitHub Wiki](../../wiki).
+This folder contains the Markdown source for the [OmenMon-Reborn GitHub Wiki](../../OmenMon-Reborn/wiki).
 
 | File | Wiki page |
 |------|-----------|
